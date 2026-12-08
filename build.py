@@ -24,9 +24,9 @@ PROJECTS = [
     ('ddb', 'web-ddb-home', 'wide', ['web-ddb-home', 'web-ddb-maker', 'web-ddb-oershop', 'web-ddb-fakenieuws', 'web-ddb-beer', 'web-ddb-shop']),
     ('brew', 'brew-01', 'tall', ['brew-01', 'brew-02', 'brew-03', 'brew-04', 'brew-05', 'brew-07', 'brew-09', 'brew-10', 'brew-12']),
     ('merch', 'ph-merch-hoodie', 'tall', ['ph-merch-hoodie', 'ph-merch-rack', 'ph-black-front', 'ph-black-back', 'ph-merch-sweater', 'd-crew', 'd-brewing', 'oe-glass']),
-    ('social', 'reserva', 'tall', ['reserva', 'lichtervelds', 'stout', 'signs45', 'ph-dv-crowd', 'ph-merch-rack']),
-    ('dv', 'ev-dv-poster', 'tall', ['ph-dv-crowd', 'ev-dv-poster', 'ev-dv-logo', 'd-dv', 'ph-dv-team', 'dv2-logo', 'dv2-post-1', 'dv2-post-2', 'dv2-post-3']),
+    ('social', 'reserva', 'tall', ['reserva', 'lichtervelds', 'stout', 'signs45', 'valentine', 'ph-merch-rack']),
     ('kris', 'site-home', 'wide', ['site-home', 'site-collections']),
+    ('dv', 'ev-dv-poster', 'tall', ['ph-dv-crowd', 'ev-dv-poster', 'ev-dv-logo', 'd-dv', 'ph-dv-team', 'dv2-logo', 'dv2-post-1', 'dv2-post-2', 'dv2-post-3']),
 ]
 
 T = {
@@ -50,7 +50,7 @@ T = {
              'Shirts, hoodies, sweaters en het Oeral-glas. Van ontwerp en drukbestand tot afstemming met drukkers, drukproef, fotoshoot en lancering op social en in de webshop.', None),
    'social': ('Social media &amp; nieuwsbrief', 'Content · Copy · E-mailmarketing',
             'Instagram, Facebook en TikTok, het hele brouwjaar door: van Boskeun met Pasen tot Stille Nacht in december. Foto, video en copy in het Nederlands en Engels, en opvolgen wat organisch bereik haalt en wat verkoopt. Elke maand schrijf en verstuur ik ook de nieuwsbrief naar onze fans, met nieuws uit de brouwerij, nieuwe bieren en de nieuwe editie van het Oerbier Fake Nieuws.', None),
-   'dv': ('Dolle Vrijdag', 'Event · Branding',
+   'dv': ('Dolle Vrijdag', 'Branding · Campagne',
           'Een avondfeest in de brouwerij, gebouwd als eigen merk om een jonger publiek binnen te halen: naam, logo met een discobal-mannetje, affiches, shirts en een eigen Instagram. Voor de volgende edities gaf ik het merk een nieuwe huisstijl: nachtblauw en koper, met een nieuw logo en vaste sjablonen voor posts en stories.', None),
    'kris': ('krisherteleer.com', 'Web · Design',
             'Een online galerij voor honderden werken van kunstenaar Kris Herteleer, met acht collecties, een interactieve kaart en een handtekening die zichzelf tekent.', 'https://www.krisherteleer.com'),
@@ -93,7 +93,7 @@ T = {
              'Shirts, hoodies, sweaters and the Oeral glass. From design and print files to printer coordination, proofs, photo shoot and launch on social and in the web shop.', None),
    'social': ('Social media &amp; newsletter', 'Content · Copy · Email marketing',
             'Instagram, Facebook and TikTok, all through the brewing year: from Boskeun at Easter to Stille Nacht in December. Photo, video and copy in Dutch and English, tracking what gets organic reach and what sells. Every month I also write and send the newsletter to our fans, with news from the brewery, new beers and the latest edition of the Oerbier Fake Nieuws.', None),
-   'dv': ('Dolle Vrijdag', 'Event · Branding',
+   'dv': ('Dolle Vrijdag', 'Branding · Campaign',
           'An evening party at the brewery, built as a brand of its own to bring in a younger crowd: name, a disco-ball mascot logo, posters, shirts and a dedicated Instagram. For the next editions I gave the brand a new identity: night blue and brass, with a new logo and fixed templates for posts and stories.', None),
    'kris': ('krisherteleer.com', 'Web · Design',
             'An online gallery for hundreds of works by artist Kris Herteleer, with eight collections, an interactive map and a signature that draws itself.', 'https://www.krisherteleer.com'),
