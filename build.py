@@ -34,7 +34,7 @@ T = {
   nav=[('#werk', 'Werk'), ('#over', 'Over'), ('#contact', 'Contact')], switch='EN', cv='cv-benjamin-herteleer.pdf', cv_btn='Cv',
   avail='Open voor een nieuwe job',
   h1=['Marketeer', 'die zelf', 'maakt.'],
-  intro='Ik ben Benjamin. Ik schrijf, ontwerp en bouw: van de copy en de campagne tot de social posts en de website. Sinds 2021 doe ik dat voor <strong>De Dolle Brouwers</strong>, nu zoek ik een nieuwe uitdaging.',
+  intro='Ik ben Benjamin. Ik schrijf, ontwerp en bouw: van de copy en de campagne tot de social posts en de website. Sinds 2021 doe ik dat voor <strong>De Dolle Brouwers</strong>.',
   cta_work='Bekijk mijn werk', cta_talk='Even kennismaken',
   marquee=['Copy', 'Content', 'Social', 'Campagnes', 'Graphic design', 'Web', 'SEO &amp; GEO'],
   more_h='Benieuwd naar meer?', more_p='Ik vertel graag het hele verhaal achter elk project.',
@@ -70,14 +70,14 @@ T = {
       ('2021 – 2025', 'Bachelor Communicatie, afstudeerrichting Digitale Marketing', 'Arteveldehogeschool Gent · met onderscheiding')],
   tools='Photoshop · Illustrator · Canva · Procreate · Shopify · Astro · AI',
   langs='Nederlands · Engels · Frans',
-  contact_h=['Even', 'kennismaken?'], contact_sub='Zoek je iemand die een idee kan bedenken én maken? Stuur me een mail.',
+  contact_h=['Even', 'kennismaken?'], contact_sub='Vragen over een project, of gewoon even hallo zeggen? Stuur me een mail.',
   copy='Kopieer', copied='Gekopieerd', footer='Zelf geschreven, ontworpen en gebouwd.', close='Sluiten',
  ),
  'en': dict(
   nav=[('#werk-en', 'Work'), ('#over-en', 'About'), ('#contact-en', 'Contact')], switch='NL', cv='cv-benjamin-herteleer-en.pdf', cv_btn='CV',
   avail='Open to a new role',
   h1=['A marketer', 'who makes', 'things.'],
-  intro='I\'m Benjamin. I write, design and build: from the copy and the campaign to the social posts and the website. Since 2021 I\'ve done that for <strong>De Dolle Brouwers</strong>, now I\'m looking for a new challenge.',
+  intro='I\'m Benjamin. I write, design and build: from the copy and the campaign to the social posts and the website. Since 2021 I\'ve done that for <strong>De Dolle Brouwers</strong>.',
   cta_work='See my work', cta_talk='Get in touch',
   marquee=['Copy', 'Content', 'Social', 'Campaigns', 'Graphic design', 'Web', 'SEO &amp; GEO'],
   more_h='Curious for more?', more_p='Happy to tell you the full story behind every project.',
@@ -113,7 +113,7 @@ T = {
       ('2021 – 2025', 'Bachelor in Communication, major in Digital Marketing', 'Arteveldehogeschool Ghent · with distinction')],
   tools='Photoshop · Illustrator · Canva · Procreate · Shopify · Astro · AI',
   langs='Dutch · English · French',
-  contact_h=['Nice to', 'meet you?'], contact_sub='Looking for someone who can come up with an idea and make it too? Send me an email.',
+  contact_h=['Nice to', 'meet you?'], contact_sub='Questions about a project, or just want to say hi? Send me an email.',
   copy='Copy', copied='Copied', footer='Written, designed and built by me.', close='Close',
  ),
 }
@@ -145,7 +145,6 @@ def view(k, t):
 <div class="right"><a class="pill dark" href="{t['cv']}" target="_blank" rel="noopener">{t['cv_btn']} ↗</a><button class="langbtn" type="button" data-set="{'en' if k == 'nl' else 'nl'}">{t['switch']}</button></div></header>
 
 <section class="hero" id="top{s}">
- <p class="avail"><i></i>{t['avail']}</p>
  <h1>{words}</h1>
  <div class="hero-side">
   <div class="portrait">{pic('me', 'Benjamin Herteleer', lazy=False)}</div>
